@@ -1,0 +1,1 @@
+{ "name": "focusloop", "version": "1.0.0", "description": "Pomodoro timer with a pure cycle engine, focus streaks and a two-week history.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8823" }, "license": "MIT" }
